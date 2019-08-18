@@ -17,5 +17,5 @@ Here is the hierarchy for running the code based on the data.
 
 **data/pdb:** contains the PDB file for each protein
 
-**data/ContactFrequencyDebra.tab**: propensity score measured from external database
+**data/Propensity.tab**: propensity score measured from external database
 
