@@ -9,6 +9,8 @@ In order to run the patch-DCA on new proteins, you need to prepare the following
 
 Here is the hierarchy for running the code based on the data.
 
+**data/proteinsSettings.txt** PDB ID and chain ID of proteins of interest.
+
 **data/alignement:** Alignment of concatenated proteins
 
 **data/docking :** result of ClusPro for each complex. **smooth**/ contains the processed docking complexes
