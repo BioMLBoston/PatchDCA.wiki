@@ -12,7 +12,7 @@ In order to run the patch-DCA on new proteins, you need to prepare the following
  
 * You need to install [PSICOV](https://github.com/psipred/psicov). If you're interested in running Patch-GREMLIN you also need to install [GREMLIN](https://github.com/soedinglab/CCMpred).
 
-* for patch building you need to use [this](https://github.com/ACRMGroup/IntPred/blob/master/bin/getPatches.pl ) script.
+* for patch building you need to use [this](https://github.com/ACRMGroup/bioptools/blob/master/src/pdbmakepatch.c ) script.
 
 Here is the hierarchy for running the code based on the data.
 
