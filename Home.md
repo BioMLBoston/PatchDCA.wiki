@@ -1,4 +1,9 @@
 Welcome to the PatchDCA wiki!
+Patch-DCA has 3 main steps as following:
+1. Building penalty information 
+2. Running PSICOV
+3. Building patches on the output of PSICOV
+
 In order to run the patch-DCA on new proteins, you need to prepare the following data
 * You need to have an alignment file for two proteins. (please see example data for the alignment format). For instruction on building alignment file, we recommend following the [GREMLIN](https://elifesciences.org/articles/02030) paper.
 * You need to have PDB files for two proteins.
