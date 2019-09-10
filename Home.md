@@ -19,7 +19,8 @@ Here is the hierarchy for running the code based on the data.
 **data/proteinsSettings.txt** PDB ID and chain ID of proteins of interest.
 ![](https://github.com/BioMLBoston/PatchDCA/blob/master/input.png)
 
-
+**data/complexName.map:** A map file which convert Alignment index (Row Index) to Residue index (First Column). This needs to created while the alignment file is constructed, 
+![](https://github.com/BioMLBoston/PatchDCA/blob/master/map.png)
 **data/alignement:** Alignment of concatenated proteins
 
 **data/docking :** result of ClusPro for each complex. **smooth**/ contains the processed docking complexes
