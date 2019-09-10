@@ -17,7 +17,7 @@ In order to run the patch-DCA on new proteins, you need to prepare the following
 Here is the hierarchy for running the code based on the data.
 
 **data/proteinsSettings.txt** PDB ID and chain ID of proteins of interest.
-
+![](https://github.com/BioMLBoston/PatchDCA/blob/master/input.png)
 
 
 **data/alignement:** Alignment of concatenated proteins
