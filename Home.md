@@ -34,14 +34,14 @@ _**data/penalty:** contains the penalty list for each residue in a complex which
 
 ## Here, the explanation for each function is given:
 
-**getDistance** : calculate the distance between two Ca of two atoms.
+**getDistance** : calculates the distance between two Ca of two residues.
 **convertToNumericalMSAMOdifies** convert an MSA to a binary representation of it. We use this function to find maximum covariance of the MSA.
 
 **GetDistanceMatrix** calculates the distance between every residue in a protein.
 
 **GaussianFilter** returns Gaussian kernel of size 3.
 
-**getContacts** calculate the distance between every two residues in a complex.
+**getContacts** calculates the distance between every two residues in a complex.
 
 **ConvertPenaltyMatrixToList** convert a penalty matrix to list which is compatible with PSICOV input.
 
